@@ -44,6 +44,15 @@ by someone other than its author. Pick one of the most cited acts under
 [Legal review](COVERAGE.md#legal-review) and report with the
 [Legal review](../../issues/new?template=review.yml) issue template.
 
+### SubQ Savant contribution
+
+I pointed @subquadratic Savant running in Hermes Agent to this repository. I just told it to read the contributor guidelines and
+to contribute to new articles in a loop.
+
+After a few loops of 100 attempts each, I contributed to increase the coverage of EU law to more that 25% of all laws.
+
+This consumed 12.5 billion tokens, all courtesy of Subquadratic. Many thanks!
+
 ## Build
 
 Requires [elan](https://github.com/leanprover/elan). No Mathlib dependency.
